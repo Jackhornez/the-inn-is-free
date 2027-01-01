@@ -1,0 +1,50 @@
+node v22.24.0, Windows 10.0.26100
+screen 1920x1080
+ok   asks at the start
+ok   No: plays without installing
+ok   closes
+ok   asks to install
+ok   the game window opens
+ok   it is installed
+ok   icons on the desktop and in the Start menu
+ok   listed in Windows settings
+front: TheInnIsFreeWindow  window 320,86,1600,946
+ok   F11 fills the screen   [0,0,1920,1080]
+ok   F11 again goes back   [320,86,1600,946]
+ok   closes
+saves after the first time: innSave
+ok   asks to replace the installed one
+ok   opens again
+ok   the page is there
+Edge 158.0.0.0  page 1264x821 @1  canvas 776x480
+ok   title with six buttons
+ok   version 1 runs
+ok   the yellow button offers the update
+ok   new game, walking around   [43 presses, inn 8,11]
+ok   no update button while playing
+ok   walks with the arrow keys   [8,11 > 4,11]
+ok   Save in the menu writes the file   [innFile1,innRuns,innSave]
+page sees: innSave,innRuns,innFile1|true|3
+page is now 884x601
+ok   Quit closes the game
+ok   starts from its place without asking
+ok   the page is there again
+ok   same place for the window   [60,40,960,680]
+ok   file 1 is still there
+ok   a second start shows the same game   [1]
+click 510,652
+ok   a click on the button brings version 99
+ok   the saves are still there after the update
+ok   no button any more
+ok   Continue goes on   [inn]
+FAIL no errors in the page   [Failed to load resource: the server responded with a status of 404 (Not Found) http://the-inn-is-free.localhost/favicon.ico ; Failed to load resource: the server responded with a status of 404 (Not Found) http://the-inn-is-free.localhost/favicon.ico]
+ok   closes again
+ok   the update stays after a new start
+ok   asks before removing
+ok   says goodbye
+ok   the app is gone
+ok   the icons are gone
+ok   gone from Windows settings
+ok   the saves stay   [game.inn,saves.json,saves.json.before,window.json]
+ok   no window files left
+1 FAILED
