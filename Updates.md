@@ -1,5 +1,12 @@
 # What is new in The Inn Is Free
 
+## Real music
+Version 5
+
+- The game has real music now: 17 tracks from "Infinity Crystal: Awakening" by Sara Garrard. Every place has its own, and so do fights, bosses, winning, a night's sleep and the endings.
+- After a fight, the music of the place goes on where it was.
+- The music makes this update bigger than the others, about 30 MB.
+
 ## A map to go back with
 Version 4
 

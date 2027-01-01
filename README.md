@@ -41,6 +41,6 @@ You can also click where you want to go. You can change every key and button und
 
 ## Thanks
 
-The people on the map and much of the furniture come from the [Liberated Pixel Cup](https://github.com/ElizaWy/LPC) library, and the portraits are made from [parts by Viktor Hahn](https://github.com/V-ktor/pixel-art-portraits). The font is [Galmuri](https://github.com/quiple/galmuri). Every artist and every licence is in [Licenses.txt](Licenses.txt), and in the game under **Credits**.
+The people on the map and much of the furniture come from the [Liberated Pixel Cup](https://github.com/ElizaWy/LPC) library, and the portraits are made from [parts by Viktor Hahn](https://github.com/V-ktor/pixel-art-portraits). The music is *Infinity Crystal: Awakening* by [Sara Garrard](https://sonatina.itch.io). The font is [Galmuri](https://github.com/quiple/galmuri). Every artist and every licence is in [Licenses.txt](Licenses.txt), and in the game under **Credits**.
 
-Those pictures and fonts keep their own free licences. The story and the code are not free to copy, change or share elsewhere without asking.
+Those pictures and fonts keep their own free licences. The music may be used in games as long as Sara Garrard is named. The story and the code are not free to copy, change or share elsewhere without asking.

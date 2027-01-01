@@ -2,7 +2,9 @@ THE INN IS FREE: CREDITS AND LICENCES
 
 Credits
 
-Story, code, music, enemies, houses, trees, ground, rooms, backgrounds of the fights, windows, icons and the figures in the fights: made by Claude for this game.
+Story, code, sounds, enemies, houses, trees, ground, rooms, backgrounds of the fights, windows, icons and the figures in the fights: made by Claude for this game.
+
+Music: Infinity Crystal: Awakening by Sara Garrard, sonatina.itch.io. Used with the permission that comes with the music: everybody may use it in a game, as long as Sara Garrard is named. Changes: the tracks were cut into loops and made equally loud. Sara Garrard did not work on this game.
 
 The portraits, the stone figure on the square and the last enemy are made from pixel-art-portraits by Viktor Hahn (viktor.hahn@web.de), github.com/V-ktor/pixel-art-portraits, licence creativecommons.org/licenses/by/4.0/ (CC BY 4.0). Changes: parts were put together and recoloured, shading was added, and hats, aprons, a chain, a sword and other extras were drawn on. Viktor Hahn did not work on this game.
 

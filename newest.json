@@ -1,11 +1,9 @@
 {
- "build": 4,
- "name": "Version 4",
+ "build": 5,
+ "name": "Version 5",
  "news": [
-  "A map in the menu: go back to any place you have reached",
-  "The chimneys stand in the roofs now",
-  "Music has its own volume in the options"
+  "Real music by Sara Garrard for every place, fight and ending"
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/the-inn-is-free/main/game.inn",
- "sha256": "6be35465823167556863b57355e70df023a229a8c8e5a7802e560f5944654868"
+ "sha256": "e6a4181e8b6d0ac891d6005d3d4082a363560450375d26bbb0f00e84673aa59f"
 }
