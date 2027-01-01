@@ -1,0 +1,23 @@
+name: Try the game on Windows
+on:
+  push:
+    branches: [windows-test]
+permissions:
+  contents: write
+jobs:
+  try:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        continue-on-error: true
+        run: |
+          Set-DisplayResolution -Width 1920 -Height 1080 -Force
+          Get-ItemProperty 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}' | Select-Object pv
+      - run: node --experimental-websocket run.js
+        continue-on-error: true
+      - shell: bash
+        run: |
+          git config user.name "windows test"; git config user.email "noreply@github.com"
+          git checkout --orphan windows-test-results; git rm -rfq --cached .; git add -f out; git commit -qm "What the test saw"; git push -f origin windows-test-results
