@@ -1,9 +1,9 @@
 {
- "build": 2,
- "name": "Version 2",
+ "build": 3,
+ "name": "Version 3",
  "news": [
-  "The room keys in the inn lie on the counter now, where you can look at them."
+  "Watch the endings you have found again, from the title screen."
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/the-inn-is-free/main/game.inn",
- "sha256": "552dc59f5eaee2fcde48dd906122eb048af66b333f7e8ac973929c9ff5e7b980"
+ "sha256": "d709129e656e155d0d9d3dcf7c1b99d39f26a6beea521a06f261d50d57862d06"
 }

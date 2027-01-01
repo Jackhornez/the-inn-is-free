@@ -1,5 +1,11 @@
 # What is new in The Inn Is Free
 
+## Watch your endings again
+Version 3
+
+- Once you have reached an ending, there is an Endings button on the title screen. It plays every ending you have found again, and it never touches your saves. Endings you haven't found yet stay a secret.
+- Endings you reached before this version are there too. Only their numbers (letters, nights and time) are missing.
+
 ## The keys on the counter
 Version 2
 

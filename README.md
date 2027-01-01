@@ -19,7 +19,7 @@ The game works without internet, and it tells you when there is a new version. Y
 - Walk through towns, a wood, a saltworks and a castle, and find out where everybody went
 - Fight things that got up and left their owners, or find out who they belong to and send them home
 - Decide when to sleep. Resting heals you completely, but it isn't as free as they say
-- Find five endings. Your saves keep count of the ones you've found
+- Find five endings. Your saves keep count of the ones you've found, and you can watch those again
 
 ![Talking to the mayor in the first town](pictures/town.png)
 ![A fight against an umbrella and some dust](pictures/fight.png)
