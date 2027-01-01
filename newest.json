@@ -1,9 +1,11 @@
 {
- "build": 3,
- "name": "Version 3",
+ "build": 4,
+ "name": "Version 4",
  "news": [
-  "Watch the endings you have found again, from the title screen."
+  "A map in the menu: go back to any place you have reached",
+  "The chimneys stand in the roofs now",
+  "Music has its own volume in the options"
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/the-inn-is-free/main/game.inn",
- "sha256": "d709129e656e155d0d9d3dcf7c1b99d39f26a6beea521a06f261d50d57862d06"
+ "sha256": "6be35465823167556863b57355e70df023a229a8c8e5a7802e560f5944654868"
 }

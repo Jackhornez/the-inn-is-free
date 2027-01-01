@@ -1,5 +1,13 @@
 # What is new in The Inn Is Free
 
+## A map to go back with
+Version 4
+
+- There is a Map in the menu now. It marks the places you have reached, and you can go back to any of them. Clouds cover what you haven't found yet.
+- If you already have a save, the map knows the places you have been to.
+- The chimneys of all the houses are new, and they stand in the roof instead of on top of it.
+- Music and sound have their own volume in the options.
+
 ## Watch your endings again
 Version 3
 
