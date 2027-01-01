@@ -1,9 +1,9 @@
 {
- "build": 5,
- "name": "Version 5",
+ "build": 6,
+ "name": "Version 6",
  "news": [
-  "Real music by Sara Garrard for every place, fight and ending"
+  "New towns, trees and castle on the map"
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/the-inn-is-free/main/game.inn",
- "sha256": "e6a4181e8b6d0ac891d6005d3d4082a363560450375d26bbb0f00e84673aa59f"
+ "sha256": "e45fa2541c5701fafc5a80650d40ff73063ed2642e7ed298e65d7c9cc315d991"
 }

@@ -1,5 +1,12 @@
 # What is new in The Inn Is Free
 
+## A prettier map
+Version 6
+
+- The towns, the saltworks, the castle and the Last Inn on the map are drawn again. You see two sides and the roof of every house, and they throw shadows.
+- New trees: oaks, birches, red and golden ones, pines, and pines with snow on the mountain.
+- Fields around Hollen, and a jetty on both sides of the salt lake.
+
 ## Real music
 Version 5
 
