@@ -1,0 +1,43 @@
+# The Inn Is Free
+
+**A mystery in the style of a classic RPG Maker game. Every inn in the land is free. So who pays?**
+
+![The title screen: an inn with its lights on, at night in the rain](pictures/title.png)
+
+You are Pim, a courier with four letters that nobody can deliver. You and your friend Odo find an inn on a rainy night, and the beds are free. In the morning there is one bed in the room, and nobody has ever heard of Odo.
+
+## Play it
+
+1. [Download the game](https://github.com/Jackhornez/the-inn-is-free/raw/main/The-Inn-Is-Free.zip) and open the zip.
+2. Drag **The Inn Is Free.html** out of the zip, to your desktop for example.
+3. Double-click it. The game opens in your browser.
+
+You don't have to install anything, and it works without internet. Your saves stay in the browser you play in, so keep using the same one.
+
+## What you do
+
+- Walk through towns, a wood, a saltworks and a castle, and find out where everybody went
+- Fight things that got up and left their owners, or find out who they belong to and send them home
+- Decide when to sleep. Resting heals you completely, but it isn't as free as they say
+- Find five endings. Your saves keep count of the ones you've found
+
+![Talking to the mayor in the first town](pictures/town.png)
+![A fight against an umbrella and some dust](pictures/fight.png)
+![A town covered in salt](pictures/marl.png)
+
+## Controls
+
+| | Keyboard | Controller |
+|---|---|---|
+| Walk | Arrow keys or WASD | Left stick or cross |
+| Talk, look, choose | Z or Enter | Bottom button |
+| Menu, back | X or Esc | Right button |
+| Walk slowly | Shift | Shoulder button |
+
+You can also click or tap where you want to go. You can change every key and button under **Options**, **Keys and controller**. There you also find larger text, less shaking, fullscreen, and a helper that shows what you can use.
+
+## Thanks
+
+The people on the map and much of the furniture come from the [Liberated Pixel Cup](https://github.com/ElizaWy/LPC) library, and the portraits are made from [parts by Viktor Hahn](https://github.com/V-ktor/pixel-art-portraits). The font is [Galmuri](https://github.com/quiple/galmuri). Every artist and every licence is in [Licenses.txt](Licenses.txt), and in the game under **Credits**.
+
+Those pictures and fonts keep their own free licences. The story and the code are not free to copy, change or share elsewhere without asking.

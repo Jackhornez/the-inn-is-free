@@ -1,0 +1,231 @@
+THE INN IS FREE: CREDITS AND LICENCES
+
+Credits
+
+Story, code, music, enemies, houses, trees, ground, rooms, backgrounds of the fights, windows, icons and the figures in the fights: made by Claude for this game.
+
+The portraits, the stone figure on the square and the last enemy are made from pixel-art-portraits by Viktor Hahn (viktor.hahn@web.de), github.com/V-ktor/pixel-art-portraits, licence creativecommons.org/licenses/by/4.0/ (CC BY 4.0). Changes: parts were put together and recoloured, shading was added, and hats, aprons, a chain, a sword and other extras were drawn on. Viktor Hahn did not work on this game.
+
+Letters in the windows: Galmuri11 by Lee Minseo (quiple), github.com/quiple/galmuri. The title of the game was drawn from Berkshire Swash by Astigmatic (Brian J. Bonislawsky). Both under the SIL Open Font License 1.1: openfontlicense.org
+
+The people on the map, the ground, trees, houses and furniture come from the Liberated Pixel Cup (LPC) library, drawn by these artists. They let everyone use their work, as long as they are named. They did not work on this game and have nothing to do with its story.
+
+Eliza Wyatt (DeathsDarling) · Lanea Zimmerman (Sharm) · Stephen Challener (Redshrike) · Johannes Sjölund (Wulax) · BlueCarrot16 · BenCreating · Durrani · YuriNikolai · Craftpix.net 2D Game Assets · Demetrius · Evert · Fabzy · Hyptosis · JaidynReiman · Joe White · kheftel · laetissima · Luke Mehl · Manuel Riecke (MrBeast) · Matthew Krohn (makrohn) · MuffinElZangano · Nila122 · Pierre Vigier (pvigier) · Richard Kettering (Jetrel) · Thane Brimhall (pennomi) · TheraHedwig
+
+LPC Revised, collected by Eliza Wyatt: github.com/ElizaWy/LPC (OGA-BY 3.0)
+Universal LPC Spritesheet Character Generator: github.com/liberatedpixelcup/Universal-LPC-Spritesheet-Character-Generator
+
+Changes: pictures were cut out, recoloured, put together into characters and houses, and a cap, signs and a statue were added. The finished character pictures (img/c_*.png) and the hat and statue in img/things.png may be shared under creativecommons.org/licenses/by-sa/3.0/ (CC BY-SA 3.0 or later) or, where the parts allow it, the licences listed below. Licence texts: static.opengameart.org/OGA-BY-3.0.txt , creativecommons.org/licenses/by-sa/3.0/ , creativecommons.org/licenses/by/3.0/ , creativecommons.org/licenses/by/4.0/ , www.gnu.org/licenses/gpl-3.0.html
+
+Places and things
+
+- Objects/Furniture/Barrel: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Objects/Furniture/Beds/Beds, Single  A: Lanea Zimmerman (Sharm), BlueCarrot16, Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-upholstery
+- Objects/Furniture/Beds/Beds, Single Headboards: Lanea Zimmerman (Sharm), BlueCarrot16, Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-upholstery
+- Objects/Furniture/Cabinet: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-modified-base-tiles
+- Objects/Furniture/Chest: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Objects/Furniture/Clock, Grandfather: Lanea Zimmerman (Sharm) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Objects/Furniture/Countertop: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-modified-base-tiles
+- Objects/Furniture/Crate: Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) 
+- Objects/Furniture/Desk, Office: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-modified-base-tiles
+- Objects/Furniture/Fireplace: Lanea Zimmerman (aka Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-modified-base-tiles
+- Objects/Furniture/Fireplace, Cast Iron: Lanea Zimmerman (aka Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-modified-base-tiles
+- Objects/Furniture/Lighting, Outdoors: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-modified-base-tiles
+- Objects/Furniture/Planter: Lanea Zimmerman (Sharm) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Objects/Furniture/Rugs/Swirling Vine Rug: Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) 
+- Objects/Furniture/Seating/Chair, Dining A: Lanea Zimmerman (Sharm), BlueCarrot16, Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-upholstery
+- Objects/Furniture/Seating/Thrones: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Objects/Furniture/Table, Ornate Wood: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Objects/Furniture/Table, Rough Wood: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-dungeon-elements
+- Objects/Small Items/Dishes A: Richard Kettering (Jetrel), BlueCarrot16, Eliza Wyatt (DeathsDarling) (OGA-BY 3.0 (Original art CC0)) opengameart.org/content/rpg-item-set opengameart.org/content/lpc-meals
+- Objects/Small Items/Fire, Fireplace: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-fireplace
+- Objects/Small Items/Food/Bread B: Richard Kettering (Jetrel), BlueCarrot16, Eliza Wyatt (DeathsDarling) (OGA-BY 3.0 (Original art CC0)) opengameart.org/content/rpg-item-set opengameart.org/content/lpc-meals opengameart.org/content/lpc-food
+- Objects/Small Items/Loose Paper: Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) 
+- Objects/Wall Items/Paintings, Landscape: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Objects/Wall Items/Paintings, Portraits: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Structure/Bridges/Wood Bridge A - Rails: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Structure/Doors/32x48px Doors/12 Panel Door A: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-animated-doors
+- Structure/Doors/64x64px Arched Doors/Arched Double Doors A: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Structure/Fences/Plain Fence A: Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) 
+- Structure/Floor/Tile C: Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) 
+- Structure/Floor/Wood Floor A: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-modified-base-tiles
+- Structure/Pillars/Stone Pillar A: Lanea Zimmerman (aka Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Structure/Roofing/Brick Chimney A: Lanea Zimmerman (aka Sharm), Eliza Wyatt (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Structure/Roofing/Flat Shingle Roof A: Lanea Zimmerman (aka Sharm), Eliza Wyatt (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Structure/Roofing/Gable Shingle Roof A: Lanea Zimmerman (aka Sharm), Eliza Wyatt (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Structure/Signs/Sign Backgrounds A: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Structure/Signs/Sign Icons A: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Structure/Stairs/Short Steps A: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Structure/Stairs/Wood Interior Stairs A: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Structure/Structures/Paneled House A: Lanea Zimmerman, Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) 
+- Structure/Wall Borders/Textured Wood Border: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-modified-base-tiles
+- Structure/Walls/Brick Wall Block Edging: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Structure/Walls/Grainy Plain Wall: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-arabic-elements
+- Structure/Walls/Jagged Stone Walls: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles
+- Structure/Walls/Striped Wallpaper A: Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) 
+- Structure/Windows/Ornamental Windows A: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-modified-base-tiles
+- Terrain/Rocks, Grasslands: Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) 
+- Terrain/flowers: Lanea Zimmerman (Sharm), Hyptosis, Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/lpc-interior-castle-tiles opengameart.org/content/lots-of-free-2d-tiles-and-sprites-by-hyptosis
+- Terrain/mushrooms: Eliza Wyatt (DeathsDarling), Hyptosis (OGA-BY 3.0) opengameart.org/content/lots-of-free-2d-tiles-and-sprites-by-hyptosis
+- Terrain/plants_autumn: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling), Hyptosis (OGA-BY 3.0) opengameart.org/content/lots-of-free-2d-tiles-and-sprites-by-hyptosis
+- Terrain/plants_summer: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling), Hyptosis (OGA-BY 3.0) opengameart.org/content/lots-of-free-2d-tiles-and-sprites-by-hyptosis
+- Terrain/plants_winter: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling), Hyptosis (OGA-BY 3.0) opengameart.org/content/lots-of-free-2d-tiles-and-sprites-by-hyptosis
+- Terrain/terrain_autumn: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Terrain/terrain_summer: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Terrain/terrain_winter: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Terrain/terrain_winter_ice: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Terrain/trees_autumn: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Terrain/trees_summer: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Terrain/trees_winter: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling) (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+- Terrain/wildflowers_autumn: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling), Demetrius (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-winter-tiles
+- Terrain/wildflowers_summer: Lanea Zimmerman (Sharm), Eliza Wyatt (DeathsDarling), Demetrius (OGA-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-winter-tiles
+
+People
+
+- beards/beard/medium, beards/mustache/walrus, hair/curly_short2/adult: ElizaWy (OGA-BY 3.0) github.com/ElizaWy/LPC/tree/main/Characters/Hair opengameart.org/content/lpc-expanded-sit-run-jump-more
+- body/bodies/child: bluecarrot16,Benjamin K. Smith (BenCreating),ElizaWy,MuffinElZangano,Durrani,Nila122,kheftel,Stephen Challener (Redshrike) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-child-standing-template opengameart.org/content/lpc-children-walk-animation opengameart.org/content/lpc-male-jumping-animation-by-durrani opengameart.org/content/lpc-male-jumping-animation-by-durrani opengameart.org/content/lpc-jump-expanded opengameart.org/content/lpc-jump-expanded
+- body/bodies/female: Benjamin K. Smith (BenCreating),bluecarrot16,TheraHedwig,Evert,MuffinElZangano,Durrani,Pierre Vigier (pvigier),ElizaWy,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-medieval-fantasy-character-sprites opengameart.org/content/lpc-ladies opengameart.org/content/lpc-7-womens-shirts opengameart.org/content/lpc-jump-expanded opengameart.org/content/lpc-be-seated opengameart.org/content/lpc-revised-character-basics gitlab.com/vagabondgame/lpc-characters opengameart.org/content/lpc-male-jumping-animation-by-durrani opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle
+- body/bodies/male: bluecarrot16,JaidynReiman,Benjamin K. Smith (BenCreating),Evert,Eliza Wyatt (ElizaWy),TheraHedwig,MuffinElZangano,Durrani,Johannes Sjölund (wulax),Stephen Challener (Redshrike) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-medieval-fantasy-character-sprites opengameart.org/content/lpc-male-jumping-animation-by-durrani opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle opengameart.org/content/lpc-revised-character-basics opengameart.org/content/lpc-be-seated opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads opengameart.org/content/lpc-jump-expanded opengameart.org/content/lpc-character-bases
+- body/bodies/teen: bluecarrot16,Evert,TheraHedwig,Benjamin K. Smith (BenCreating),MuffinElZangano,Durrani,Pierre Vigier (pvigier),Eliza Wyatt (ElizaWy),Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-medieval-fantasy-character-sprites opengameart.org/content/lpc-ladies opengameart.org/content/lpc-teen-unisex-base-clothes opengameart.org/content/lpc-jump-expanded opengameart.org/content/lpc-revised-character-basics opengameart.org/content/lpc-be-seated gitlab.com/vagabondgame/lpc-characters opengameart.org/content/lpc-male-jumping-animation-by-durrani opengameart.org/content/lpc-jump-expanded
+- cape/solid/bg: Nila122,JaidynReiman (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more opengameart.org/content/lpc-roman-armor
+- cape/solid/fg: bluecarrot16,JaidynReiman (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more opengameart.org/content/lpc-roman-armor opengameart.org/content/lpc-clothing-updates
+- dress/bodice/female/hurt, dress/bodice/female/slash, dress/bodice/female/walk, legs/skirts/belle/thin: bluecarrot16,Matthew Krohn (makrohn),Lanea Zimmerman (Sharm) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-dress-in-combat-poses opengameart.org/content/lpc-clothing-updates
+- dress/sash/female/hurt, dress/sash/female/slash, dress/sash/female/walk: bluecarrot16,Thane Brimhall (pennomi),laetissima,Matthew Krohn (makrohn) (CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-2-characters
+- feet/boots/basic/male, feet/boots/basic/thin: JaidynReiman,bluecarrot16,Nila122 (OGA-BY 3.0,CC-BY-SA 3.0,GPL 2.0,GPL 3.0) opengameart.org/content/lpc-clothes-and-hair opengameart.org/content/lpc-expanded-socks-shoes
+- feet/shoes/basic/male: JaidynReiman,bluecarrot16,Johannes Sjölund (wulax) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-medieval-fantasy-character-sprites opengameart.org/content/lpc-clothing-updates opengameart.org/content/lpc-expanded-socks-shoes
+- feet/shoes/basic/thin: JaidynReiman,Joe White,Johannes Sjölund (wulax) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-medieval-fantasy-character-sprites opengameart.org/content/lpc-clothing-updates opengameart.org/content/lpc-expanded-socks-shoes
+- hair/balding/adult: ElizaWy (OGA-BY 3.0) opengameart.org/content/lpc-hair
+- hair/bangs_bun/adult: ElizaWy,bluecarrot16 (CC0) opengameart.org/content/lpc-hair github.com/ElizaWy/LPC/blob/main/Characters/Hair opengameart.org/content/lpc-expanded-sit-run-jump-more
+- hair/bedhead/adult, hair/long/adult, hair/messy1/adult: JaidynReiman,Manuel Riecke (MrBeast) (CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-expanded-hair
+- hair/messy3/adult: Fabzy,bluecarrot16 (CC-BY-SA 3.0) opengameart.org/content/the-revolution-hair opengameart.org/content/lpc-hair
+- hair/parted/adult: JaidynReiman,Joe White,Manuel Riecke (MrBeast) (CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24 opengameart.org/content/lpc-expanded-hair
+- hair/parted_side_bangs/child: JaidynReiman (OGA-BY 3.0+,CC-BY 3.0+,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24
+- hair/plain/adult: JaidynReiman,Manuel Riecke (MrBeast),Joe White (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/ponytail-and-plain-hairstyles opengameart.org/content/lpc-expanded-hair
+- hair/wavy/child: Nila122 (OGA-BY 3.0,CC-BY-SA 3.0,GPL 2.0,GPL 3.0) opengameart.org/content/3-hairs-for-lpc
+- head/heads/human/child: Stephen Challener (Redshrike),kheftel,bluecarrot16 (OGA-BY 3.0,CC-BY 3.0,GPL 3.0) opengameart.org/content/ opengameart.org/content/lpc-child-standing-template opengameart.org/content/lpc-character-bases
+- head/heads/human/female: bluecarrot16,Benjamin K. Smith (BenCreating),Stephen Challener (Redshrike) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/ opengameart.org/content/lpc-character-bases
+- head/heads/human/female_elderly, head/heads/human/male_elderly: Benjamin K. Smith (BenCreating),Eliza Wyatt (ElizaWy),Stephen Challener (Redshrike) (OGA-BY 3.0,CC-BY 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-revised-elders opengameart.org/content/lpc-character-bases
+- head/heads/human/female_small: ElizaWy,Stephen Challener (Redshrike) (OGA-BY 3.0,CC-BY) 
+- head/heads/human/male: bluecarrot16,Benjamin K. Smith (BenCreating),Stephen Challener (Redshrike) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-character-bases
+- head/heads/human/male_gaunt: Stephen Challener (Redshrike),bluecarrot16 (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-folk
+- head/heads/human/male_plump: Stephen Challener (Redshrike),?? (CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-folk
+- legs/pants/child/walk, legs/skirts/child/walk, torso/clothes/shirt/child/walk: Nila122 (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-clothes-for-children
+- legs/pants/male: bluecarrot16,JaidynReiman,ElizaWy,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike) (OGA-BY 3.0,GPL 3.0,CC-BY-SA 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-medieval-fantasy-character-sprites opengameart.org/content/lpc-expanded-pants
+- legs/pants/thin: bluecarrot16,JaidynReiman,ElizaWy,Joe White,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike) (OGA-BY 3.0,GPL 3.0,CC-BY-SA 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-medieval-fantasy-character-sprites opengameart.org/content/lpc-clothing-updates opengameart.org/content/lpc-expanded-pants
+- neck/scarf: Nila122,JaidynReiman,Johannes Sjölund (wulax),Stephen Challener (Redshrike) (OGA-SA 3.0,CC-BY-SA 3.0,GPL 2.0,GPL 3.0) opengameart.org/content/more-lpc-clothes-and-hair
+- shoulders/mantal/male: bluecarrot16,JaidynReiman (OGA-BY 3.0,GPL 3.0) opengameart.org/content/lpc-pirates
+- torso/aprons/apron/male/hurt, torso/aprons/apron/male/slash, torso/aprons/apron/male/walk: Nila122 (OGA-BY 3.0,CC-BY-SA 3.0,GPL 2.0,GPL 3.0) opengameart.org/content/lpc-aprons
+- torso/aprons/apron_full/female/hurt, torso/aprons/apron_full/female/slash, torso/aprons/apron_full/female/walk, torso/aprons/apron_half/female/hurt, torso/aprons/apron_half/female/slash, torso/aprons/apron_half/female/walk: ElizaWy,bluecarrot16 (OGA-BY 3.0,GPL 3.0) opengameart.org/content/lpc-clothing-updates
+- torso/aprons/suspenders/male/hurt, torso/aprons/suspenders/male/slash, torso/aprons/suspenders/male/walk: ElizaWy,JaidynReiman (OGA-BY 3.0) github.com/ElizaWy/LPC/tree/main/Characters/Clothing opengameart.org/content/lpc-expanded-sit-run-jump-more
+- torso/clothes/blouse_longsleeve/female/hurt, torso/clothes/blouse_longsleeve/female/slash, torso/clothes/blouse_longsleeve/female/walk: bluecarrot16,ElizaWy,Lanea Zimmerman (Sharm) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles opengameart.org/content/lpc-7-womens-shirts
+- torso/clothes/longsleeve/longsleeve2/male: ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax) (OGA-BY 3.0) opengameart.org/content/lpc-revised-character-basics github.com/ElizaWy/LPC/tree/main/Characters/Clothing opengameart.org/content/lpc-expanded-sit-run-jump-more opengameart.org/content/lpc-expanded-simple-shirts
+- torso/clothes/longsleeve/longsleeve2_buttoned/male, torso/clothes/longsleeve/longsleeve2_buttoned/teen: ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax) (OGA-BY 3.0) opengameart.org/content/lpc-revised-character-basics github.com/ElizaWy/LPC/tree/main/Characters/Clothing opengameart.org/content/lpc-expanded-sit-run-jump-more opengameart.org/content/lpc-expanded-simple-shirts
+- torso/clothes/robe/female/hurt, torso/clothes/robe/female/slash, torso/clothes/robe/female/walk: Luke Mehl (CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/female-mage-clothing-set
+- torso/clothes/vest/male/hurt, torso/clothes/vest/male/slash, torso/clothes/vest/male/walk: bluecarrot16,Thane Brimhall (pennomi),laetissima,Stephen Challener (Redshrike),Johannes Sjölund (wulax) (CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-2-characters opengameart.org/content/lpc-gentleman opengameart.org/content/lpc-pirates
+- torso/jacket/collared/male/hurt, torso/jacket/collared/male/slash, torso/jacket/collared/male/walk: bluecarrot16 (CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-gentleman opengameart.org/content/lpc-pirates
+- torso/jacket/frock/male/hurt, torso/jacket/frock/male/slash, torso/jacket/frock/male/walk: bluecarrot16 (CC-BY-SA 3.0) opengameart.org/content/lpc-pirates
+- torso/jacket/trench/male/hurt, torso/jacket/trench/male/slash, torso/jacket/trench/male/walk: bluecarrot16 (CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-gentleman
+- torso/jacket/trim/frock_buttons/hurt, torso/jacket/trim/frock_buttons/slash, torso/jacket/trim/frock_buttons/walk, torso/jacket/trim/frock_lapel/hurt, torso/jacket/trim/frock_lapel/slash, torso/jacket/trim/frock_lapel/walk: bluecarrot16 (OGA-BY 3.0) opengameart.org/content/lpc-pirates
+- torso/waist/belt_leather/female/hurt, torso/waist/belt_leather/female/slash, torso/waist/belt_leather/female/walk, torso/waist/belt_leather/male/hurt, torso/waist/belt_leather/male/slash, torso/waist/belt_leather/male/walk: bluecarrot16,Johannes Sjölund (wulax),Matthew Krohn (makrohn) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-combat-armor-for-women opengameart.org/content/lpc-pirates
+- torso/waist/belt_robe/male/hurt, torso/waist/belt_robe/male/slash, torso/waist/belt_robe/male/walk: Johannes Sjölund (wulax),Matthew Krohn (makrohn) (OGA-BY 3.0,CC-BY-SA 3.0,GPL 3.0) opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+
+======================================================================
+FONTS: Galmuri11 (in the game) and Berkshire Swash by Astigmatic (title picture)
+======================================================================
+
+Copyright © 2019–2025 Lee Minseo (quiple@quiple.dev)
+
+This font software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+<https://openfontlicense.org>
+
+# SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+
+## PREAMBLE
+
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+## DEFINITIONS
+
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+## PERMISSION & CONDITIONS
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1. Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2. Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3. No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4. The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5. The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+## TERMINATION
+
+This license becomes null and void if any of the above conditions are
+not met.
+
+## DISCLAIMER
+
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
