@@ -9,6 +9,7 @@ public class W{
 [DllImport("user32.dll")]public static extern bool GetWindowRect(IntPtr h,out R r);
 [DllImport("user32.dll")]public static extern bool ClientToScreen(IntPtr h,ref P p);
 [DllImport("user32.dll")]public static extern IntPtr GetForegroundWindow();
+[DllImport("user32.dll")]public static extern bool ShowWindow(IntPtr h,int n);
 [DllImport("user32.dll")]public static extern bool SetForegroundWindow(IntPtr h);
 [DllImport("user32.dll")]public static extern bool SetWindowPos(IntPtr h,IntPtr a,int x,int y,int w,int t,uint f);
 [DllImport("user32.dll")]public static extern bool SetCursorPos(int x,int y);
@@ -23,7 +24,7 @@ public static string Rect(IntPtr h){R r;GetWindowRect(h,out r);return r.L+","+r.
 public static string Click(IntPtr h,int x,int y){P p;p.X=x;p.Y=y;ClientToScreen(h,ref p);SetCursorPos(p.X,p.Y);System.Threading.Thread.Sleep(80);mouse_event(2,0,0,0,UIntPtr.Zero);System.Threading.Thread.Sleep(60);mouse_event(4,0,0,0,UIntPtr.Zero);return p.X+","+p.Y;}
 }
 '@
-function Game{[W]::FindWindow('TheInnIsFreeWindow',$null)}
+function Game{[W]::FindWindow('TheInnIsFreeWindow',[NullString]::Value)}
 function Box{[W]::FindWindow('#32770','The Inn Is Free')}
 function Shot($f){$s=[System.Windows.Forms.SystemInformation]::PrimaryMonitorSize;$b=New-Object System.Drawing.Bitmap $s.Width,$s.Height;$g=[System.Drawing.Graphics]::FromImage($b);$g.CopyFromScreen(0,0,0,0,$b.Size);$b.Save($f);$g.Dispose();$b.Dispose();"$($s.Width)x$($s.Height)"}
 while($null -ne ($l=[Console]::In.ReadLine())){try{$r=Invoke-Expression $l}catch{$r="ERR "+$_}

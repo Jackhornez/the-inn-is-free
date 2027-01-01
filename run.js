@@ -21,7 +21,7 @@ let ws,id=0,ask={},errs=[];const connect=async()=>{const t=await until(async()=>
 const cdp=(method,params={})=>new Promise(r=>{ask[++id]=r;ws.send(JSON.stringify({id,method,params}))}),ev=async e=>{const r=await cdp('Runtime.evaluate',{expression:e,returnByValue:true,awaitPromise:true});return r.result.exceptionDetails?'ERR '+r.result.exceptionDetails.exception?.description:r.result.result.value};
 setTimeout(()=>{log('FAIL took too long');process.exit(1)},420000);
 (async()=>{
- log('node '+process.version+', Windows '+require('os').release());log('screen '+await shot('0'));
+await win('(New-Object -ComObject Shell.Application).MinimizeAll()');log('node '+process.version+', Windows '+require('os').release());log('screen '+await shot('0'));
  // 1. the real app, as a player gets it
  const dir=fs.mkdtempSync(path.join(require('os').tmpdir(),'zip-')),mine=path.join(dir,'The Inn Is Free.exe');fs.copyFileSync(path.join(here,'real.exe'),mine);
  start(mine);ok('asks to install',await until(box,15000));await shot('1-install');await win('[W]::SetForegroundWindow((Box))');await key('enter');
