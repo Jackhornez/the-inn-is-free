@@ -1,5 +1,9 @@
-# Updates
+# What is new in The Inn Is Free
 
-## Version 1.0, 1 January 2027
+## The first version for Windows
+Version 1
 
-The first version on GitHub: the whole story, with five endings.
+- The whole story, with five endings.
+- The Inn Is Free is an app with its own window and icon, and it works without internet.
+- F11 is full screen, and there is a Quit button on the title screen.
+- The game tells you when there is a new version.

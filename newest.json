@@ -1,0 +1,9 @@
+{
+ "build": 1,
+ "name": "Version 1",
+ "news": [
+  "The first version for Windows: the whole story, with five endings."
+ ],
+ "url": "https://raw.githubusercontent.com/Jackhornez/the-inn-is-free/main/game.inn",
+ "sha256": "ec16c5aa2076c84dc1d3983de3f6daf31fac9c157c2bbf3710b8a6279bca0c8d"
+}

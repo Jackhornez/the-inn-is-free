@@ -6,13 +6,13 @@
 
 You are Pim, a courier with four letters that nobody can deliver. You and your friend Odo find an inn on a rainy night, and the beds are free. In the morning there is one bed in the room, and nobody has ever heard of Odo.
 
-## Play it
+## Play it on Windows
 
 1. [Download the game](https://github.com/Jackhornez/the-inn-is-free/raw/main/The-Inn-Is-Free.zip) and open the zip.
-2. Drag **The Inn Is Free.html** out of the zip, to your desktop for example.
-3. Double-click it. The game opens in your browser.
+2. Double-click **The Inn Is Free.exe** and choose Yes to install it.
+3. Windows may say "Windows protected your PC", because the app has no paid signature. Choose **More info**, then **Run anyway**.
 
-You don't have to install anything, and it works without internet. Your saves stay in the browser you play in, so keep using the same one.
+The game works without internet, and it tells you when there is a new version. Your saves always stay.
 
 ## What you do
 
@@ -33,8 +33,9 @@ You don't have to install anything, and it works without internet. Your saves st
 | Talk, look, choose | Z or Enter | Bottom button |
 | Menu, back | X or Esc | Right button |
 | Walk slowly | Shift | Shoulder button |
+| Full screen | F11 | |
 
-You can also click or tap where you want to go. You can change every key and button under **Options**, **Keys and controller**. There you also find larger text, less shaking, fullscreen, and a helper that shows what you can use.
+You can also click where you want to go. You can change every key and button under **Options**, **Keys and controller**. There you also find larger text, less shaking, and a helper that shows what you can use.
 
 ## Thanks
 
