@@ -1,5 +1,11 @@
 # What is new in The Inn Is Free
 
+## Small fixes
+Version 7
+
+- In fights you can read again when something "is listening", so you know when to deliver a letter. The words were hidden behind the blue windows.
+- On the map, the text under it no longer runs into itself in small windows.
+
 ## A prettier map
 Version 6
 

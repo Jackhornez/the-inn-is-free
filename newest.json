@@ -1,9 +1,9 @@
 {
- "build": 6,
- "name": "Version 6",
+ "build": 7,
+ "name": "Version 7",
  "news": [
-  "New towns, trees and castle on the map"
+  "small fixes: words that were hidden in fights and on the map"
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/the-inn-is-free/main/game.inn",
- "sha256": "e45fa2541c5701fafc5a80650d40ff73063ed2642e7ed298e65d7c9cc315d991"
+ "sha256": "1070fe77406a0968fa43ff77c833cdf5ec2c09c9d8a8d4b05975bfaab1edc17a"
 }
